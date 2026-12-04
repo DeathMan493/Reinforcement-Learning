@@ -1,4 +1,5 @@
 {
+  ".gitattributes": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992",
   ".gitignore": "225883905376dfb7e6f437c4c468716cf5eb5bd2a2f24c2b4545628ac26d3d85",
   "README.md": "149944d6ec80f1d8ef2d5e99a0de16d0f6608eb8f9364beb2dc6992e1364c1d3",
   "assets/decisions.json": "950ad9787af4cab318baaa24292c86d8999144e437c7733dcbb0c012123fe824",
@@ -102,6 +103,7 @@
   "coding/warehouse_marl/training.py": "f1058e6f852e0986774ad0219b57bb38a28c570eb075c0da8004c79ae277dc00",
   "coding/warehouse_marl/utils.py": "ce9941aacbdf5bf134f5cfda2a70a40d9a067a61c8e0a57907c7b99433383f99",
   "coding/warehouse_marl/warehouse_maps.py": "36b0fc29e7440dc4ad4e9f5e8558c7be62baff2e5509463c06c80b5b7e7827cc",
+  "results/PUBLICATION_CHECKS.json": "037498fe2abd7d104fb16c08b8c5e93287ba990e738999a86c50763c0968f798",
   "results/long_ppo_small/AUDIT.json": "241391ed4f7734245301f68c5d113eefbb4544b62146bfdc164216b4bd2aee28",
   "results/long_ppo_small/EPISODE_1000_DECISION.json": "4d5332396a44a6de7b9fe62f5b736376887deb35f06154aa9dda4c38659f406f",
   "results/long_ppo_small/FINAL_RESULTS.json": "9568d3301846541c806b4029bd366a4d4cfea511c4955caf7e893e78bd741669",
@@ -150,6 +152,5 @@
   "results/recovery/RESULTS.md": "dc0e1be0f74e0ef36f01f4bac12d85d2a43c39aa02e033d4dfd96011c95a32e4",
   "results/recovery/all_results.csv": "f4a343d5dff1818913d6c5fd93623724c38c42da666d6ffbad4f2a234de8ac43",
   "results/recovery/audited_tables.json": "84659eb690d65d05e0f25ee11da79ac5285f03c00d59758fa59207c6c1242c79",
-  "results/recovery/learning_ablations.json": "3892fef591b471e9a24139e438cf49170d3443915575e2111e953de2c612be09",
-  "results/PUBLICATION_CHECKS.json": "037498fe2abd7d104fb16c08b8c5e93287ba990e738999a86c50763c0968f798"
+  "results/recovery/learning_ablations.json": "3892fef591b471e9a24139e438cf49170d3443915575e2111e953de2c612be09"
 }
