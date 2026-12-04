@@ -1,0 +1,13 @@
+{
+  "total_steps": 600,
+  "hidden_dim": 32,
+  "batch_size": 2,
+  "warmup_episodes": 2,
+  "updates_per_episode": 1,
+  "epsilon_anneal_steps": 400,
+  "eval_interval": 300,
+  "validation_episodes": 1,
+  "checkpoint_interval": 200,
+  "log_interval_episodes": 4,
+  "environment": {"episode_limit": 50}
+}

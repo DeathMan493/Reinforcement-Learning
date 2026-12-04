@@ -1,0 +1,17 @@
+{
+  "continue_to_5000": true,
+  "relative_gain": 0.05439755973563809,
+  "improving_seeds": 3,
+  "validation_throughput": 46.08888888888889,
+  "initial_throughput": 43.71111111111111,
+  "random_control": 40.833333333333336,
+  "nearest_control": 47.53333333333333,
+  "zero_delivery_rate": 0.0,
+  "rule": {
+    "minimum_relative_gain_over_untrained": 0.05,
+    "minimum_improving_seeds": 2,
+    "require_at_least_random_control": true,
+    "maximum_zero_delivery_rate": 0.05,
+    "action": "Continue to 5000 if all criteria pass; otherwise stop at 1000 and report the pilot"
+  }
+}

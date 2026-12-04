@@ -23,3 +23,7 @@ Run the lab files:
 python "Lab 1/cartpole_lab1.py"
 python "Lab 1/tic_tac_toe_rl.py"
 ```
+
+## Course project
+
+- [Warehouse robot coordination with reinforcement learning](Project/Warehouse-MARL/README.md): algorithms, trained-policy demo GIF, setup instructions and evaluated results.

@@ -1,0 +1,12 @@
+{
+  "condition": "vdn_curriculum",
+  "seed": 0,
+  "total_steps": 500000,
+  "epsilon_anneal_steps": 400000,
+  "updates_per_episode": 16,
+  "target_update_interval": 40,
+  "eval_interval": 50000,
+  "validation_episodes": 10,
+  "checkpoint_interval": 100000,
+  "log_interval_episodes": 100
+}

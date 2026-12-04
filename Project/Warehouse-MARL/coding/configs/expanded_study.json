@@ -1,0 +1,20 @@
+{
+  "study_kind": "research",
+  "layouts": ["open", "aisles", "bottleneck"],
+  "robot_counts": [2, 4],
+  "sensor_ranges": [1, 2],
+  "conditions": ["iql", "vdn", "vdn_curriculum", "qmix"],
+  "seeds": [60, 61, 62],
+  "test_episodes": 50,
+  "test_seed_offset": 20000,
+  "training": {
+    "total_steps": 100000,
+    "epsilon_anneal_steps": 80000,
+    "updates_per_episode": 16,
+    "target_update_interval": 40,
+    "eval_interval": 10000,
+    "validation_episodes": 5,
+    "checkpoint_interval": 20000,
+    "log_interval_episodes": 50
+  }
+}

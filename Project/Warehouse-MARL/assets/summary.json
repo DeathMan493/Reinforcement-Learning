@@ -1,0 +1,15 @@
+{
+  "condition": "ppo_sparse",
+  "policy_seed": 210,
+  "episode_seed": 2110000000,
+  "seed_rule": "Default demo episode seed declared before inspecting recovery final results; never chosen for successful behavior. Additional CLI seeds are user-specified illustrations.",
+  "layout": "warehouse_small",
+  "agents": 2,
+  "checkpoint_sha256": "86f86fffda07be6230012ec7d7d964990345d24c81f0ecb50b0b79495df77726",
+  "steps": 1000,
+  "deliveries": 54,
+  "pickups": 56,
+  "unloads": 54,
+  "distinction": "Learned global task selection with explicit global A* navigation; not learned primitive-action MAPPO",
+  "purpose": "Illustrative replay only; not a substitute for the 30-episode heldout evaluations"
+}

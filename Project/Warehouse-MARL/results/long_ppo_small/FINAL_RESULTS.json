@@ -1,0 +1,370 @@
+{
+  "status": {
+    "status": "completed",
+    "episode": 5000,
+    "selected_episode": 5000,
+    "fixed_final_alias": "selected_validation",
+    "updated_at": "2026-11-23T16:49:11.715117+00:00"
+  },
+  "validation": [
+    {
+      "episode": 0,
+      "steps_per_policy": 0,
+      "mean": 43.71111111111111,
+      "sd": 1.8148563865231038,
+      "zero_delivery_rate": 0.0,
+      "per_policy": [
+        {
+          "episodes": 30,
+          "total_steps": 30000,
+          "deliveries": 1359,
+          "throughput": 45.3,
+          "throughput_per_robot": 22.65,
+          "zero_delivery_rate": 0.0,
+          "blocked_forward_rate": 0.00015974076356084981,
+          "mode": "greedy",
+          "information": "global task features and global map planner at execution",
+          "limitations": "Planner-assisted task allocation, not learned primitive navigation or decentralized MAPPO",
+          "checkpoint_sha256": "35eb8bb49b7d5d00fbb0161597b79d0af10eaf9951e59a3b9d4d2600a216e3f6",
+          "policy_seed": 310
+        },
+        {
+          "episodes": 30,
+          "total_steps": 30000,
+          "deliveries": 1323,
+          "throughput": 44.1,
+          "throughput_per_robot": 22.05,
+          "zero_delivery_rate": 0.0,
+          "blocked_forward_rate": 4.625988805107092e-05,
+          "mode": "greedy",
+          "information": "global task features and global map planner at execution",
+          "limitations": "Planner-assisted task allocation, not learned primitive navigation or decentralized MAPPO",
+          "checkpoint_sha256": "b27be5e5e3efc0326c04186f28286aa03f36b0872d0d93510d8c4dbab1ac4b1a",
+          "policy_seed": 311
+        },
+        {
+          "episodes": 30,
+          "total_steps": 30000,
+          "deliveries": 1252,
+          "throughput": 41.733333333333334,
+          "throughput_per_robot": 20.866666666666667,
+          "zero_delivery_rate": 0.0,
+          "blocked_forward_rate": 0.00018885741265344664,
+          "mode": "greedy",
+          "information": "global task features and global map planner at execution",
+          "limitations": "Planner-assisted task allocation, not learned primitive navigation or decentralized MAPPO",
+          "checkpoint_sha256": "02201e3afa7b80dfea31673ef189445b1fbfdd059f382f267fcdab8f52a9bcc2",
+          "policy_seed": 312
+        }
+      ]
+    },
+    {
+      "episode": 1000,
+      "steps_per_policy": 1000000,
+      "mean": 46.08888888888889,
+      "sd": 1.3167018279412022,
+      "zero_delivery_rate": 0.0,
+      "per_policy": [
+        {
+          "episodes": 30,
+          "total_steps": 30000,
+          "deliveries": 1383,
+          "throughput": 46.1,
+          "throughput_per_robot": 23.05,
+          "zero_delivery_rate": 0.0,
+          "blocked_forward_rate": 4.7886986711361186e-05,
+          "mode": "greedy",
+          "information": "global task features and global map planner at execution",
+          "limitations": "Planner-assisted task allocation, not learned primitive navigation or decentralized MAPPO",
+          "checkpoint_sha256": "0342fb5f28ec2197f4d03f9eac8da3c55fdf2f16ad35c6e2286e8c589512b315",
+          "policy_seed": 310
+        },
+        {
+          "episodes": 30,
+          "total_steps": 30000,
+          "deliveries": 1343,
+          "throughput": 44.766666666666666,
+          "throughput_per_robot": 22.383333333333333,
+          "zero_delivery_rate": 0.0,
+          "blocked_forward_rate": 2.3377048413867265e-05,
+          "mode": "greedy",
+          "information": "global task features and global map planner at execution",
+          "limitations": "Planner-assisted task allocation, not learned primitive navigation or decentralized MAPPO",
+          "checkpoint_sha256": "b3f1c371405975bdc2536450b2f82372bb6d5b0878558edde5b3d18bdc495b29",
+          "policy_seed": 311
+        },
+        {
+          "episodes": 30,
+          "total_steps": 30000,
+          "deliveries": 1422,
+          "throughput": 47.4,
+          "throughput_per_robot": 23.7,
+          "zero_delivery_rate": 0.0,
+          "blocked_forward_rate": 4.61563314947728e-05,
+          "mode": "greedy",
+          "information": "global task features and global map planner at execution",
+          "limitations": "Planner-assisted task allocation, not learned primitive navigation or decentralized MAPPO",
+          "checkpoint_sha256": "28029385b814780ece6ecce03b63bcb80b3ee06a71e7ad1a24cb30ad15d19a31",
+          "policy_seed": 312
+        }
+      ]
+    },
+    {
+      "episode": 2000,
+      "steps_per_policy": 2000000,
+      "mean": 44.333333333333336,
+      "sd": 1.225198396632609,
+      "zero_delivery_rate": 0.0,
+      "per_policy": [
+        {
+          "episodes": 30,
+          "total_steps": 30000,
+          "deliveries": 1335,
+          "throughput": 44.5,
+          "throughput_per_robot": 22.25,
+          "zero_delivery_rate": 0.0,
+          "blocked_forward_rate": 0.0,
+          "mode": "greedy",
+          "information": "global task features and global map planner at execution",
+          "limitations": "Planner-assisted task allocation, not learned primitive navigation or decentralized MAPPO",
+          "checkpoint_sha256": "2fdff69befdf65967987be1a9ccb22d0d7ef6974df93199cdc2001534cc515b7",
+          "policy_seed": 310
+        },
+        {
+          "episodes": 30,
+          "total_steps": 30000,
+          "deliveries": 1364,
+          "throughput": 45.46666666666667,
+          "throughput_per_robot": 22.733333333333334,
+          "zero_delivery_rate": 0.0,
+          "blocked_forward_rate": 9.315757603987145e-05,
+          "mode": "greedy",
+          "information": "global task features and global map planner at execution",
+          "limitations": "Planner-assisted task allocation, not learned primitive navigation or decentralized MAPPO",
+          "checkpoint_sha256": "f3f96ec18b48be4d184022e20a4baa7c751e369f06576e2e6b30900a4a3808c9",
+          "policy_seed": 311
+        },
+        {
+          "episodes": 30,
+          "total_steps": 30000,
+          "deliveries": 1291,
+          "throughput": 43.03333333333333,
+          "throughput_per_robot": 21.516666666666666,
+          "zero_delivery_rate": 0.0,
+          "blocked_forward_rate": 0.00012170780390438634,
+          "mode": "greedy",
+          "information": "global task features and global map planner at execution",
+          "limitations": "Planner-assisted task allocation, not learned primitive navigation or decentralized MAPPO",
+          "checkpoint_sha256": "7eb48a2d40cfa5f12ac44b4decad62e69d92831f71bd77fcdc9f54457d3c1217",
+          "policy_seed": 312
+        }
+      ]
+    },
+    {
+      "episode": 3000,
+      "steps_per_policy": 3000000,
+      "mean": 44.47777777777778,
+      "sd": 1.203851842736164,
+      "zero_delivery_rate": 0.0,
+      "per_policy": [
+        {
+          "episodes": 30,
+          "total_steps": 30000,
+          "deliveries": 1312,
+          "throughput": 43.733333333333334,
+          "throughput_per_robot": 21.866666666666667,
+          "zero_delivery_rate": 0.0,
+          "blocked_forward_rate": 4.811046161987924e-05,
+          "mode": "greedy",
+          "information": "global task features and global map planner at execution",
+          "limitations": "Planner-assisted task allocation, not learned primitive navigation or decentralized MAPPO",
+          "checkpoint_sha256": "277f7f9477c546df9b8e7aa87647ee8a4098dd4d9bfa0d7e8f22dc8ffa1186c7",
+          "policy_seed": 310
+        },
+        {
+          "episodes": 30,
+          "total_steps": 30000,
+          "deliveries": 1376,
+          "throughput": 45.86666666666667,
+          "throughput_per_robot": 22.933333333333334,
+          "zero_delivery_rate": 0.0,
+          "blocked_forward_rate": 7.044568637580425e-05,
+          "mode": "greedy",
+          "information": "global task features and global map planner at execution",
+          "limitations": "Planner-assisted task allocation, not learned primitive navigation or decentralized MAPPO",
+          "checkpoint_sha256": "de2878e2677f21387935c859d06762976bd52b8ae49d57f40951c41ff95e31f4",
+          "policy_seed": 311
+        },
+        {
+          "episodes": 30,
+          "total_steps": 30000,
+          "deliveries": 1315,
+          "throughput": 43.833333333333336,
+          "throughput_per_robot": 21.916666666666668,
+          "zero_delivery_rate": 0.0,
+          "blocked_forward_rate": 2.355435166647038e-05,
+          "mode": "greedy",
+          "information": "global task features and global map planner at execution",
+          "limitations": "Planner-assisted task allocation, not learned primitive navigation or decentralized MAPPO",
+          "checkpoint_sha256": "53866ac034a05463f5560798e89bc43b3205cc0a9f4943af2f1ee1996e92d32d",
+          "policy_seed": 312
+        }
+      ]
+    },
+    {
+      "episode": 4000,
+      "steps_per_policy": 4000000,
+      "mean": 44.9,
+      "sd": 1.9649710204252666,
+      "zero_delivery_rate": 0.0,
+      "per_policy": [
+        {
+          "episodes": 30,
+          "total_steps": 30000,
+          "deliveries": 1282,
+          "throughput": 42.733333333333334,
+          "throughput_per_robot": 21.366666666666667,
+          "zero_delivery_rate": 0.0,
+          "blocked_forward_rate": 0.0,
+          "mode": "greedy",
+          "information": "global task features and global map planner at execution",
+          "limitations": "Planner-assisted task allocation, not learned primitive navigation or decentralized MAPPO",
+          "checkpoint_sha256": "5acdb17aadf0f6baa7797031d60be56b4691c40f22dcb866f59dcd4e37cc417a",
+          "policy_seed": 310
+        },
+        {
+          "episodes": 30,
+          "total_steps": 30000,
+          "deliveries": 1397,
+          "throughput": 46.56666666666667,
+          "throughput_per_robot": 23.283333333333335,
+          "zero_delivery_rate": 0.0,
+          "blocked_forward_rate": 6.988445769660827e-05,
+          "mode": "greedy",
+          "information": "global task features and global map planner at execution",
+          "limitations": "Planner-assisted task allocation, not learned primitive navigation or decentralized MAPPO",
+          "checkpoint_sha256": "a19950621d9b9f0a11a7bd20e2ff973bf854f739b6975f6247d7702658b6863a",
+          "policy_seed": 311
+        },
+        {
+          "episodes": 30,
+          "total_steps": 30000,
+          "deliveries": 1362,
+          "throughput": 45.4,
+          "throughput_per_robot": 22.7,
+          "zero_delivery_rate": 0.0,
+          "blocked_forward_rate": 4.7315999905368e-05,
+          "mode": "greedy",
+          "information": "global task features and global map planner at execution",
+          "limitations": "Planner-assisted task allocation, not learned primitive navigation or decentralized MAPPO",
+          "checkpoint_sha256": "ab8eefcd628934eaf107ad2ae3f40a7526c57fb8df6c48872e66136f1869e29d",
+          "policy_seed": 312
+        }
+      ]
+    },
+    {
+      "episode": 5000,
+      "steps_per_policy": 5000000,
+      "mean": 46.6,
+      "sd": 2.3411772916870524,
+      "zero_delivery_rate": 0.0,
+      "per_policy": [
+        {
+          "episodes": 30,
+          "total_steps": 30000,
+          "deliveries": 1317,
+          "throughput": 43.9,
+          "throughput_per_robot": 21.95,
+          "zero_delivery_rate": 0.0,
+          "blocked_forward_rate": 7.213619313263441e-05,
+          "mode": "greedy",
+          "information": "global task features and global map planner at execution",
+          "limitations": "Planner-assisted task allocation, not learned primitive navigation or decentralized MAPPO",
+          "checkpoint_sha256": "a44a5b9fd438b133332dcec11a36f9a4a02f2675bcd824c6764aaf60825b444f",
+          "policy_seed": 310
+        },
+        {
+          "episodes": 30,
+          "total_steps": 30000,
+          "deliveries": 1435,
+          "throughput": 47.833333333333336,
+          "throughput_per_robot": 23.916666666666668,
+          "zero_delivery_rate": 0.0,
+          "blocked_forward_rate": 0.0,
+          "mode": "greedy",
+          "information": "global task features and global map planner at execution",
+          "limitations": "Planner-assisted task allocation, not learned primitive navigation or decentralized MAPPO",
+          "checkpoint_sha256": "d246db7d15902d33dc03e04c33a14b413543644a76ee1ea60b90e468c6339f43",
+          "policy_seed": 311
+        },
+        {
+          "episodes": 30,
+          "total_steps": 30000,
+          "deliveries": 1442,
+          "throughput": 48.06666666666667,
+          "throughput_per_robot": 24.033333333333335,
+          "zero_delivery_rate": 0.0,
+          "blocked_forward_rate": 4.6779248725265475e-05,
+          "mode": "greedy",
+          "information": "global task features and global map planner at execution",
+          "limitations": "Planner-assisted task allocation, not learned primitive navigation or decentralized MAPPO",
+          "checkpoint_sha256": "7d8f03868183cc2e9e46eca2a36b61b4560e4ac06d50b62e3c8a1f051fdf00d8",
+          "policy_seed": 312
+        }
+      ]
+    }
+  ],
+  "test": [
+    {
+      "condition": "initial",
+      "checkpoint_episode": 0,
+      "policies": 3,
+      "episodes": 150,
+      "mean": 41.75333333333334,
+      "sd": 1.7334743532378363,
+      "zero_delivery_rate": 0.0,
+      "deliveries": 6263
+    },
+    {
+      "condition": "selected_validation",
+      "checkpoint_episode": 5000,
+      "policies": 3,
+      "episodes": 150,
+      "mean": 49.07333333333334,
+      "sd": 0.6165495384260156,
+      "zero_delivery_rate": 0.0,
+      "deliveries": 7361
+    },
+    {
+      "condition": "random",
+      "checkpoint_episode": null,
+      "policies": 1,
+      "episodes": 50,
+      "mean": 42.68,
+      "sd": null,
+      "zero_delivery_rate": 0.0,
+      "deliveries": 2134
+    },
+    {
+      "condition": "nearest",
+      "checkpoint_episode": null,
+      "policies": 1,
+      "episodes": 50,
+      "mean": 45.62,
+      "sd": null,
+      "zero_delivery_rate": 0.0,
+      "deliveries": 2281
+    },
+    {
+      "condition": "cost",
+      "checkpoint_episode": null,
+      "policies": 1,
+      "episodes": 50,
+      "mean": 41.88,
+      "sd": null,
+      "zero_delivery_rate": 0.0,
+      "deliveries": 2094
+    }
+  ],
+  "scope": "Small warehouse / two robots only. Learned PPO shelf-task selection + explicit A* navigation. Fresh test list after validation-only checkpoint selection."
+}

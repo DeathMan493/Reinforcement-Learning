@@ -1,0 +1,27 @@
+{
+  "study_kind": "integration_smoke",
+  "layouts": ["open", "aisles", "bottleneck"],
+  "robot_counts": [2, 4],
+  "sensor_ranges": [1, 2],
+  "conditions": ["iql", "vdn", "vdn_curriculum", "qmix"],
+  "seeds": [59],
+  "test_episodes": 2,
+  "test_seed_offset": 10000,
+  "training": {
+    "total_steps": 500,
+    "epsilon_anneal_steps": 400,
+    "hidden_dim": 16,
+    "mixer_dim": 8,
+    "hypernet_dim": 16,
+    "batch_size": 2,
+    "replay_capacity": 16,
+    "warmup_episodes": 2,
+    "updates_per_episode": 2,
+    "eval_interval": 250,
+    "validation_episodes": 1,
+    "checkpoint_interval": 250,
+    "target_update_interval": 10,
+    "log_interval_episodes": 10,
+    "environment": {"episode_limit": 50}
+  }
+}

@@ -1,0 +1,218 @@
+[
+  {
+    "layout": "warehouse_small",
+    "agents": 2,
+    "comparison": "PPO + A* minus Untrained neural + A*",
+    "policy_seed_deltas": [
+      7.233333333333334,
+      10.0,
+      3.5333333333333385
+    ],
+    "mean": 6.922222222222224,
+    "sd": 3.244539572425804
+  },
+  {
+    "layout": "warehouse_small",
+    "agents": 2,
+    "comparison": "Cost-aware PPO + A* minus Untrained neural + A*",
+    "policy_seed_deltas": [
+      6.366666666666667,
+      8.866666666666667,
+      2.1666666666666714
+    ],
+    "mean": 5.800000000000002,
+    "sd": 3.385754470326122
+  },
+  {
+    "layout": "warehouse_small",
+    "agents": 2,
+    "comparison": "Imitation + PPO + A* minus Imitation only + A*",
+    "policy_seed_deltas": [
+      3.1000000000000014,
+      0.1666666666666714,
+      -0.3999999999999986
+    ],
+    "mean": 0.955555555555558,
+    "sd": 1.8786322842055219
+  },
+  {
+    "layout": "warehouse_small",
+    "agents": 4,
+    "comparison": "PPO + A* minus Untrained neural + A*",
+    "policy_seed_deltas": [
+      7.63333333333334,
+      7.633333333333326,
+      -0.4333333333333371
+    ],
+    "mean": 4.944444444444443,
+    "sd": 4.657292171462983
+  },
+  {
+    "layout": "warehouse_small",
+    "agents": 4,
+    "comparison": "Cost-aware PPO + A* minus Untrained neural + A*",
+    "policy_seed_deltas": [
+      7.533333333333331,
+      5.833333333333329,
+      1.3333333333333286
+    ],
+    "mean": 4.899999999999996,
+    "sd": 3.2036437588054856
+  },
+  {
+    "layout": "warehouse_small",
+    "agents": 4,
+    "comparison": "Imitation + PPO + A* minus Imitation only + A*",
+    "policy_seed_deltas": [
+      0.7666666666666657,
+      0.03333333333333144,
+      0.29999999999999716
+    ],
+    "mean": 0.36666666666666475,
+    "sd": 0.3711842908553354
+  },
+  {
+    "layout": "warehouse_medium",
+    "agents": 2,
+    "comparison": "PPO + A* minus Untrained neural + A*",
+    "policy_seed_deltas": [
+      4.666666666666664,
+      7.033333333333331,
+      0.3333333333333357
+    ],
+    "mean": 4.01111111111111,
+    "sd": 3.397766150695895
+  },
+  {
+    "layout": "warehouse_medium",
+    "agents": 2,
+    "comparison": "Cost-aware PPO + A* minus Untrained neural + A*",
+    "policy_seed_deltas": [
+      4.133333333333333,
+      8.06666666666667,
+      1.3666666666666671
+    ],
+    "mean": 4.522222222222223,
+    "sd": 3.3668866814797815
+  },
+  {
+    "layout": "warehouse_medium",
+    "agents": 2,
+    "comparison": "Imitation + PPO + A* minus Imitation only + A*",
+    "policy_seed_deltas": [
+      0.6666666666666714,
+      -1.5,
+      0.13333333333333286
+    ],
+    "mean": -0.23333333333333192,
+    "sd": 1.128912948125075
+  },
+  {
+    "layout": "warehouse_medium",
+    "agents": 4,
+    "comparison": "PPO + A* minus Untrained neural + A*",
+    "policy_seed_deltas": [
+      7.666666666666671,
+      3.2666666666666657,
+      2.3999999999999915
+    ],
+    "mean": 4.444444444444443,
+    "sd": 2.8239714614023366
+  },
+  {
+    "layout": "warehouse_medium",
+    "agents": 4,
+    "comparison": "Cost-aware PPO + A* minus Untrained neural + A*",
+    "policy_seed_deltas": [
+      7.566666666666663,
+      4.933333333333337,
+      1.5666666666666629
+    ],
+    "mean": 4.688888888888887,
+    "sd": 3.0074598608817404
+  },
+  {
+    "layout": "warehouse_medium",
+    "agents": 4,
+    "comparison": "Imitation + PPO + A* minus Imitation only + A*",
+    "policy_seed_deltas": [
+      0.1666666666666572,
+      0.6666666666666572,
+      -0.7999999999999972
+    ],
+    "mean": 0.011111111111105743,
+    "sd": 0.745604403102554
+  },
+  {
+    "layout": "warehouse_large",
+    "agents": 2,
+    "comparison": "PPO + A* minus Untrained neural + A*",
+    "policy_seed_deltas": [
+      1.6333333333333329,
+      5.733333333333331,
+      0.8333333333333286
+    ],
+    "mean": 2.7333333333333307,
+    "sd": 2.6286878856189833
+  },
+  {
+    "layout": "warehouse_large",
+    "agents": 2,
+    "comparison": "Cost-aware PPO + A* minus Untrained neural + A*",
+    "policy_seed_deltas": [
+      6.800000000000004,
+      7.599999999999998,
+      3.633333333333333
+    ],
+    "mean": 6.011111111111112,
+    "sd": 2.0977059780556404
+  },
+  {
+    "layout": "warehouse_large",
+    "agents": 2,
+    "comparison": "Imitation + PPO + A* minus Imitation only + A*",
+    "policy_seed_deltas": [
+      0.5333333333333385,
+      0.46666666666666856,
+      -0.10000000000000142
+    ],
+    "mean": 0.3000000000000019,
+    "sd": 0.348010216963688
+  },
+  {
+    "layout": "warehouse_large",
+    "agents": 4,
+    "comparison": "PPO + A* minus Untrained neural + A*",
+    "policy_seed_deltas": [
+      3.700000000000003,
+      3.9000000000000057,
+      1.9333333333333371
+    ],
+    "mean": 3.177777777777782,
+    "sd": 1.0823499810511767
+  },
+  {
+    "layout": "warehouse_large",
+    "agents": 4,
+    "comparison": "Cost-aware PPO + A* minus Untrained neural + A*",
+    "policy_seed_deltas": [
+      5.599999999999994,
+      1.6000000000000085,
+      3.1000000000000085
+    ],
+    "mean": 3.433333333333337,
+    "sd": 2.0207259421636827
+  },
+  {
+    "layout": "warehouse_large",
+    "agents": 4,
+    "comparison": "Imitation + PPO + A* minus Imitation only + A*",
+    "policy_seed_deltas": [
+      -0.3333333333333286,
+      1.3333333333333286,
+      -0.13333333333332575
+    ],
+    "mean": 0.2888888888888914,
+    "sd": 0.910026454641917
+  }
+]

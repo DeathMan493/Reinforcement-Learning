@@ -1,0 +1,14 @@
+{
+  "checks": {
+    "pytest": "81 passed in 49.22 seconds",
+    "wheel": "built successfully; includes warehouse_marl and recovery",
+    "demo": "replayed supplied policy/seed: 54 deliveries in 1000 steps"
+  },
+  "excluded": [
+    "virtual environments",
+    "full runs/checkpoint collection",
+    "college reports and presentations",
+    "authoring tools and source backups"
+  ],
+  "demo_checkpoint": "coding/pretrained/ppo_sparse/seed_210/final.pt"
+}

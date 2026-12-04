@@ -1,0 +1,10 @@
+{
+  "condition": "vdn",
+  "seed": 0,
+  "total_steps": 20000,
+  "epsilon_anneal_steps": 15000,
+  "eval_interval": 5000,
+  "validation_episodes": 3,
+  "checkpoint_interval": 5000,
+  "log_interval_episodes": 5
+}
